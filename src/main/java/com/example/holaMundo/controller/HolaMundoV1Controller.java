@@ -10,12 +10,12 @@ import org.springframework.web.bind.annotation.RestController;
 public class HolaMundoV1Controller {
     @GetMapping
     public String holaMundo() {
-        return "hola mundo v1.0.0";
+        return "Hola Mundo v1.0.0";
     }
 
     @PostMapping
     public String despedida() {
-        return "despedida v1.1.0";
+        return "Despedida v1.1.0";
     }
 
 }
