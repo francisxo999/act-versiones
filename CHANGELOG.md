@@ -1,1 +1,2 @@
 - v1.0.0: Se crea el Microservicio.
+- v1.1.0: Se agrega el Endpoint de despedida.
