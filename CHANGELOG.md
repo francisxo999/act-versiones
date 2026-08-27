@@ -5,3 +5,4 @@
 * v2.0.0: Se implementa la seguridad mediante OAuth 2.0 y JWT.
 * v2.1.0: Se integra autenticación con Amazon Cognito.
 * v2.2.0: Se migra la autenticación a Microsoft Entra ID (Azure AD).
+* v2.2.0: Migrar autenticación a Microsoft Entra ID.
